@@ -36,9 +36,6 @@ Thumbs.db
 .vscode/
 .idea/
 
-# 🧪 Streamlit cache
-.streamlit/secrets.toml
-
 # 🚫 Temporary files
 *.tmp
 *.bak
